@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<head>
+  <meta charset="UTF-8">
+  <title>AFG Chiper site</title>
+  <style>
+    body {
+      background-color: rgb(0, 13, 80);
+      color: rgb(0, 204, 255);
+      font-family: Arial, sans-serif;
+      margin: 30px;
+    }
+    input {
+      background-color: rgb(1, 40, 49);
+      padding: 5px;
+      font-size: 16px;
+      color: rgb(228, 220, 0);
+      margin-top: 10px;
+    }
+    input::placeholder {
+      color: rgb(116, 107, 3);
+      opacity: 1;
+    }
+    button {
+      background-color: rgb(0, 72, 90);
+      padding: 5px 10px;
+      font-size: 16px;
+      margin-left: 10px;
+      color: rgb(180, 166, 5);
+      margin-top: 10px;
+    }
+    button:hover {
+      background-color: rgb(0, 27, 33);
+    }
+    #result, #result2 {
+      margin-top: 10px;
+      font-weight: bold;
+      color: rgb(0, 204, 255);
+    }
+  </style>
+</head>
+<body>
+
+<h2>Jlhzhy Jpwoly olyl:</h2> <!--Ceasar Cipher here -->
+<input id="userInput" type="text" placeholder="C">
+<button onclick="checkText()">Proof</button>
+<p id="result"></p>
+
+<h2>Xzetgmzg tgeamz jvpt:</h2> <!--Vigenere cipher here:, key:TheSpawn -->
+<input id="userInput2" type="text" placeholder="V">
+<button onclick="checkText2()">Proof</button>
+<p id="result2"></p>
+
+<h2>Zokszyvgrxzo Xrksvi sviv:</h2><!--Alphabetical Cipher here:-->
+<input id="userInput3" type="text" placeholder="A">
+<button onclick="checkText3()">Proof</button>
+<p id="result3"></p>
+
+<script>
+  function checkText() {
+    const input = document.getElementById("userInput").value.trim();
+    const DdiaryText = "He never wanted for this to happen"; // в шифре Цезеря
+    const WhatIsUpp = "Did they deserve what happend to them? They were just near to him"
+
+    if (input === DdiaryText) {
+      window.location.href = "Ddiary.html";
+    } 
+    if(input === WhatIsUpp){
+      window.location.href = "WhatIsUpp.html";
+    }
+    else {
+      document.getElementById("result").textContent = "Wrong";
+    }
+  }
+
+  function checkText2() {
+    const input = document.getElementById("userInput2").value.trim();
+    const correctText = "A real beliver will take everything for true if it's said by the right people"; // Шифр Вирджинии:key: HeWasTooCarefree
+
+    if (input === correctText) {
+      window.location.href = "MyDearDiary.html";
+    } else {
+      document.getElementById("result2").textContent = "Wrong";
+    }
+  }
+
+  function checkText3() {
+    const input = document.getElementById("userInput3").value.trim();
+    const correctText = "I SHOULD BE HAPPY NOW, WHY AREN'T I?!?!"; // alphabetical chipher
+
+    if (input === correctText) {
+      window.location.href = "CRASHOUT.html";
+    } else {
+      document.getElementById("result3").textContent = "Wrong";
+    }
+  }
+</script>
+
+</body>
+</html>
